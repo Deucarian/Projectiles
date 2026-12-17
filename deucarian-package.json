@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.projectiles",
-  "displayName": "Deucarian Projectiles",
+  "displayName": "KernKit Projectiles",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [],
   "runtimeAssemblies": [
