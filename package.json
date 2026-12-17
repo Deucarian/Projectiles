@@ -1,8 +1,8 @@
 {
   "name": "com.deucarian.projectiles",
   "version": "0.3.0",
-  "displayName": "Deucarian Projectiles",
-  "description": "Generic projectile launch, movement, lifetime, impact, and cleanup foundations for Deucarian games.",
+  "displayName": "KernKit Projectiles",
+  "description": "Generic projectile launch, movement, lifetime, impact, and cleanup foundations for games built with KernKits.",
   "unity": "6000.3",
   "author": {
     "name": "Deucarian"
