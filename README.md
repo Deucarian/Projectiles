@@ -1,4 +1,4 @@
-# Deucarian Projectiles
+# KernKit Projectiles
 
 ## Typed definition workflow
 
@@ -56,13 +56,13 @@ Use `#main` for stable package consumption and `#develop` when testing active pa
 
 ## When To Use This
 
-Use this package when you need Generic projectile launch, movement, lifetime, impact, and cleanup foundations for Deucarian games.
+Use this package when you need Generic projectile launch, movement, lifetime, impact, and cleanup foundations for games built with KernKits.
 
 Do not use this package to take ownership of capabilities outside its `AGENTS.md` boundary. Reusable behavior should stay with the package that owns that capability in the Package Registry governance docs.
 
 ## Quick Start
 
-1. Install the package through Deucarian Package Installer or Unity Package Manager using the URL above.
+1. Install the package through KernKit Package Installer or Unity Package Manager using the URL above.
 2. Let Unity finish resolving packages and compiling assemblies.
 3. Import the `Basic Projectile Lifecycle` sample if you want a working reference scene or setup.
 4. Start from the package README sections above and the public runtime/editor APIs in this repository.
@@ -83,7 +83,7 @@ git diff --check
 
 ## Troubleshooting
 
-- Package does not resolve: confirm the stable or development Git URL matches the Package Registry entry and that required Deucarian dependencies are installed.
+- Package does not resolve: confirm the stable or development Git URL matches the Package Registry entry and that required KernKit dependencies are installed.
 - Unity compile errors after install: let Package Manager finish resolving dependencies, then check asmdef references against `package.json` dependencies.
 - Behavior appears to belong in another package: consult `AGENTS.md` and the Package Registry governance docs before moving or duplicating code.
 
